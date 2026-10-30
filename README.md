@@ -3,9 +3,6 @@
 **Senior Financial Data, Statistical & Regulatory Reporting Specialist**  
 *MSc Investment Analysis | BSc Statistics & Insurance Science*
 
-[📄 Download Full Analytical CV (PDF)](./Theodoros_Karopoulos_CV.pdf)
-
----
 
 I bridge 20+ years of institutional financial reporting, EU regulatory compliance (ELSTAT, Eurostat, IMF standards), and credit risk policy with modern quantitative Python analytics, machine learning, and GenAI automation.
 
