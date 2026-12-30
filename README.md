@@ -63,6 +63,7 @@ An interactive pre-match report: result probabilities next to the margin-free bo
 - IMF Advanced Seminar on Government Finance Statistics, Washington DC (2019)
 - Eurostat training on EU Deficit & Debt Statistics, Riga (2016)
 - Python Programming: 100 Days of Code Bootcamp (Udemy, 2025)
+- The Complete Full-Stack Web Development Bootcamp (Udemy, 2026)
 
 **Languages:** Greek (native) · English (C1) · French (A2)
 
