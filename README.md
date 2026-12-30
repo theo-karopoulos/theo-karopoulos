@@ -1,44 +1,71 @@
 # Hi, I'm Theo Karopoulos 👋
 
-**Senior Financial Data, Statistical & Regulatory Reporting Specialist**  
-*MSc Investment Analysis | BSc Statistics & Insurance Science*
+**Statistical & Quantitative Analyst** · forecasting, model validation, data storytelling
+*Fiscal & financial analysis background · MSc Investment Analysis · BSc Statistics & Insurance Science · Athens, Greece*
 
-
-I bridge 20+ years of institutional financial reporting, EU regulatory compliance (ELSTAT, Eurostat, IMF standards), and credit risk policy with modern quantitative Python analytics, machine learning, and GenAI automation.
-
-### 🎯 Key Competencies
-- **Regulatory & Financial Reporting:** EU Deficit & Debt statistics, GFS frameworks, public sector balance sheets, regulatory compliance.
-- **Credit & Financial Risk Analytics:** Credit scoring models, SME cash-flow analysis, Early Warning Systems (EWS), Model Risk Management (MRM).
-- **Automation & Business Intelligence:** End-to-end Python pipelines, Power BI dashboarding, advanced Power Query/VBA workflows, LLM/RAG integration.
+I have spent more than 20 years validating and reporting financial and statistical data in the public sector and in banking, most recently as Government Finance Statistics Officer at the Hellenic Statistical Authority (ELSTAT). Alongside that work I build quantitative projects in Python to apply statistical modelling, forecast evaluation and dashboards to problems where **honest uncertainty** matters more than a good-looking number.
 
 ---
 
-### 🚀 Featured Portfolio Project
+## 🚀 Featured project: Match Forecast Dashboard
 
-#### 🛡️ [GenAI Risk Copilot — Enterprise EWS & MRM Platform](https://github.com/theo-karopoulos/EWS-GenAI-Risk-Copilot)
-[![Live Demo](https://img.shields.io/badge/Demo-Live%20App-blue?style=flat&logo=streamlit)](https://ews-genai-risk-copilot-5nr6rzjb6grgdzxhufm6q5.streamlit.app)
-An end-to-end Early Warning System (EWS) and Model Risk Management platform built for financial advisory and credit risk evaluation.
-* **Predictive Analytics:** XGBoost classifier predicting 2-year probability of default ($ROC-AUC = 0.868$, $Gini = 0.736$).
-* **Explainable AI (XAI):** SHAP value decomposition for credit risk drivers.
-* **GenAI Automation:** LangChain (LCEL) + GPT-4o-mini automated MRM validation report generator adhering to SR 11-7 standards.
-* **Regulatory RAG:** ChromaDB vector search across supervisory framework documents.
-* **Interactive UI:** Multi-tab Streamlit interface featuring a real-time borrower risk simulator.
+**[▶ Live demo](https://theo-karopoulos.github.io/match-forecast-dashboard-demo/)** · [repository](https://github.com/theo-karopoulos/match-forecast-dashboard-demo)
 
----
+An interactive pre-match report: result probabilities next to the margin-free bookmaker price, the evidence behind each call, and a **track record that grades every prediction after the match**.
 
-### 🛠️ Technical Toolkit
+- **Decision first, evidence after:** 1X2, score grid and goal markets, model versus market, value and stake rules with a reliability grade, then team and squad context.
+- **Honest by design:** the model's log loss is shown beside the market's, and descriptive indicators are labelled as such, not mixed into the probabilities.
+- **One self-contained HTML file** (no server, no tracking, no external requests).
+- The demo runs on **simulated data only** (fictional league, players and prices); it is not betting advice.
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Quantitative & Python Stack** | Python (Pandas, NumPy, Matplotlib, Scikit-Learn, XGBoost, SHAP) |
-| **GenAI & RAG Architecture** | LangChain (LCEL), OpenAI GPT-4o-mini, ChromaDB |
-| **BI & Data Analytics** | Power BI, Advanced Excel, Power Query, M, VBA, SQL |
-| **Domain Standards** | EU Statistical Frameworks (ESA 2010), GFS, Credit Risk Scoring, SR 11-7 |
+**Engine behind it:** [match-forecast-lab](https://github.com/theo-karopoulos/match-forecast-lab), a tested Python package that benchmarks Elo, time-decayed Dixon-Coles and an interpretable composite index with walk-forward validation, leakage tests, calibration, bootstrap inference, margin removal and closing-line value. Across 20 simulated leagues the richer models reliably beat a one-number rating, but **none beat the market price**, and I report that result as it is.
 
 ---
 
-### 🎓 Education & Professional Credentials
-- **MSc in Investment Analysis** — University of Stirling, UK
-- **BSc in Statistics & Insurance Science** — University of Piraeus, Greece
-- **IMF Advanced Seminar on Government Finance Statistics** — Washington DC, USA
-- **Eurostat Training on EU Deficit & Debt Statistics** — Riga, Latvia
+## 🎯 What I do
+
+**Primary: quantitative & statistical analysis**
+- Forecasting and probabilistic model evaluation (proper scoring rules, calibration, uncertainty)
+- Data validation, reconciliation and statistical quality control of large datasets
+- Reproducible analysis in Python, with tests and CI
+
+**Secondary: fiscal & financial analysis**
+- Government finance statistics and EU reporting (ESA 2010, deficit and debt statistics)
+- Public budget monitoring and reporting
+- Credit assessment: financial-statement diagnostics, ratio analysis, scorecard-based decisions
+
+---
+
+## 🛠️ Toolkit
+
+| Area | Tools |
+|---|---|
+| Statistics & modelling | Python (pandas, NumPy, SciPy, scikit-learn), Poisson / Dixon-Coles models, Elo, ordered logit, bootstrap |
+| Data & BI | Power BI (DAX), Power Query (M), advanced Excel (VBA), SQL / PostgreSQL (basic) |
+| Engineering practice | Git & GitHub, pytest, GitHub Actions, REST APIs (basic familiarity) |
+| Domain standards | ESA 2010, Government Finance Statistics (GFS), EU Deficit & Debt statistics |
+
+---
+
+## 💼 Experience
+
+| Period | Role |
+|---|---|
+| 2014 – 2025 | Government Finance Statistics Officer, Hellenic Statistical Authority (ELSTAT), Piraeus |
+| 2005 – 2013 | Regular Budget Officer, Ministry of Rural Development and Food, Athens |
+| 2002 – 2005 | Corporate Finance Analyst, Agricultural Bank of Greece (ATEBANK), Athens |
+| 2001 – 2002 | Credit Policy Analyst, Eurobank Cards S.A., Athens |
+
+## 🎓 Education & training
+
+- **MSc Investment Analysis**, University of Stirling (UK)
+- **BSc Statistics & Insurance Science**, University of Piraeus (Greece)
+- IMF Advanced Seminar on Government Finance Statistics, Washington DC (2019)
+- Eurostat training on EU Deficit & Debt Statistics, Riga (2016)
+- Python Programming: 100 Days of Code Bootcamp (Udemy, 2025)
+
+**Languages:** Greek (native) · English (C1) · French (A2)
+
+---
+
+📫 Open to roles in statistical analysis, data analytics and quantitative / financial analysis.
