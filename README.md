@@ -1,9 +1,9 @@
-# Hi, I'm Theo Karopoulos 👋
+  # Hi, I'm Theo Karopoulos 👋
 
 **Statistical & Quantitative Analyst** · forecasting, model validation, data storytelling
 *Fiscal & financial analysis background · MSc Investment Analysis · BSc Statistics & Insurance Science · Athens, Greece*
 
-I have spent more than 20 years validating and reporting financial and statistical data in the public sector and in banking, most recently as Government Finance Statistics Officer at the Hellenic Statistical Authority (ELSTAT). Alongside that work I build quantitative projects in Python to apply statistical modelling, forecast evaluation and dashboards to problems where **honest uncertainty** matters more than a good-looking number.
+I have spent most of my career validating and reporting financial and statistical data in the public sector and in banking, most recently as Government Finance Statistics Officer at the Hellenic Statistical Authority (ELSTAT). Alongside that work I build quantitative projects in Python to apply statistical modelling, forecast evaluation and dashboards to problems where **honest uncertainty** matters more than a good-looking number.
 
 ---
 
